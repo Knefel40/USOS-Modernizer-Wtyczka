@@ -39,11 +39,6 @@ Przy aktualizacji użyj nowego folderu i wyłącz lub usuń poprzednią kopię, 
 
 Rozszerzenie korzysta z uprawnienia `storage` do zapamiętywania przełączników. Moduł pulpitu działa lokalnie w przeglądarce. Nie wysyła danych do zewnętrznych usług i nie modyfikuje danych na serwerze uczelni.
 
-## Testowanie
-
-Wersję 0.6.2 sprawdzono na lokalnym, odtworzonym DOM odpowiadającym strukturze obserwowanej na USOS UŚ. Test potwierdził: wykrycie i przeniesienie ankiety, dopasowanie nazw kursów po kodach, rozwinięcie typów zajęć, prawidłowe ustawienie kolejności sekcji oraz przywrócenie oryginalnych elementów po wyłączeniu modułu. Przeprowadzono także kontrolę składni JavaScript, manifestu, parsowania CSS i integralności archiwum ZIP.
-
-Test lokalny nie zastępuje testu na żywej sesji USOS. Po instalacji warto sprawdzić szczególnie: czy karta ankiet znalazła się w pulpicie, czy nazwy w mini-planach są pełne, czy kliknięcie wpisu nadal otwiera szczegóły USOS i czy wyłączenie modułu przywraca stary układ.
 
 ---
 
