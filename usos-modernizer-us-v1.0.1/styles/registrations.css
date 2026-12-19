@@ -1,0 +1,324 @@
+/* Registration pages — scoped to USOS UŚ routes only. */
+html.usos-modernizer-registration-page body {
+  background: #080f1c !important;
+}
+
+html.usos-modernizer-registration-page .usos-ui,
+html.usos-modernizer-registration-page #layout-main-content,
+html.usos-modernizer-registration-page main#layout-main-content {
+  color: #e7eefb !important;
+  min-width: 0 !important;
+}
+
+html.usos-modernizer-registration-page [data-usos-modernizer-registration-heading="true"] {
+  color: #f3f6ff !important;
+  font-weight: 800 !important;
+  letter-spacing: -.025em !important;
+  line-height: 1.25 !important;
+}
+
+html.usos-modernizer-registration-page h1[data-usos-modernizer-registration-heading="true"] {
+  margin: 0 0 18px !important;
+  font-size: clamp(22px, 2vw, 29px) !important;
+}
+
+html.usos-modernizer-registration-page h2[data-usos-modernizer-registration-heading="true"],
+html.usos-modernizer-registration-page h3[data-usos-modernizer-registration-heading="true"] {
+  margin: 20px 0 12px !important;
+  font-size: 17px !important;
+}
+
+html.usos-modernizer-registration-page [data-usos-modernizer-registration-form="true"] {
+  box-sizing: border-box !important;
+  min-width: 0 !important;
+}
+
+html.usos-modernizer-registration-page fieldset[data-usos-modernizer-registration-form="true"] {
+  margin: 14px 0 !important;
+  padding: 16px !important;
+  border: 1px solid rgba(139, 167, 255, .22) !important;
+  border-radius: 12px !important;
+  background: linear-gradient(145deg, #121f32 0%, #0e1929 100%) !important;
+}
+
+html.usos-modernizer-registration-page fieldset[data-usos-modernizer-registration-form="true"] legend {
+  padding: 0 8px !important;
+  color: #dce7ff !important;
+  font-weight: 750 !important;
+}
+
+html.usos-modernizer-registration-page table[data-usos-modernizer-registration-table="true"] {
+  width: 100% !important;
+  max-width: 100% !important;
+  border-collapse: separate !important;
+  border-spacing: 0 5px !important;
+  border: 0 !important;
+  color: #e5edfb !important;
+  font-size: 12px !important;
+}
+
+html.usos-modernizer-registration-page table[data-usos-modernizer-registration-table="true"] thead th,
+html.usos-modernizer-registration-page table[data-usos-modernizer-registration-table="true"] > tbody > tr:first-child > th {
+  padding: 11px 13px !important;
+  border: 0 !important;
+  background: #203653 !important;
+  color: #e8f0ff !important;
+  font-size: 10px !important;
+  font-weight: 800 !important;
+  text-align: left !important;
+}
+
+html.usos-modernizer-registration-page table[data-usos-modernizer-registration-table="true"] tbody td {
+  padding: 11px 13px !important;
+  border-top: 1px solid rgba(145, 169, 210, .13) !important;
+  border-bottom: 1px solid rgba(145, 169, 210, .13) !important;
+  background: #121f32 !important;
+  color: #e2ebf9 !important;
+  line-height: 1.5 !important;
+  vertical-align: middle !important;
+}
+
+html.usos-modernizer-registration-page table[data-usos-modernizer-registration-table="true"] tbody tr:hover td {
+  background: #192b44 !important;
+}
+
+html.usos-modernizer-registration-page table[data-usos-modernizer-registration-table="true"] tbody tr[data-um-registration-status="registered"] td:first-child {
+  border-left: 3px solid #48c99b !important;
+}
+html.usos-modernizer-registration-page table[data-usos-modernizer-registration-table="true"] tbody tr[data-um-registration-status="waitlist"] td:first-child {
+  border-left: 3px solid #a68bff !important;
+}
+html.usos-modernizer-registration-page table[data-usos-modernizer-registration-table="true"] tbody tr[data-um-registration-status="full"] td:first-child {
+  border-left: 3px solid #f0ad6b !important;
+}
+html.usos-modernizer-registration-page table[data-usos-modernizer-registration-table="true"] tbody tr[data-um-registration-status="closed"] td:first-child {
+  border-left: 3px solid #d87878 !important;
+}
+html.usos-modernizer-registration-page table[data-usos-modernizer-registration-table="true"] tbody tr[data-um-registration-status="available"] td:first-child {
+  border-left: 3px solid #63b2ff !important;
+}
+
+html.usos-modernizer-registration-page [data-usos-modernizer-registration-hidden="true"] {
+  display: none !important;
+}
+
+.um-registration-toolbar {
+  display: grid !important;
+  grid-template-columns: minmax(180px, 1fr) minmax(280px, 1.2fr) auto !important;
+  align-items: end !important;
+  gap: 12px 18px !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  margin: 16px 0 9px !important;
+  padding: 14px 16px !important;
+  border: 1px solid rgba(139, 167, 255, .22) !important;
+  border-radius: 13px !important;
+  background: linear-gradient(145deg, #14243a 0%, #101b2c 100%) !important;
+  color: #e8effb !important;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, .15) !important;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+}
+
+.um-registration-toolbar-heading {
+  display: flex !important;
+  min-width: 0 !important;
+  flex-direction: column !important;
+  gap: 4px !important;
+}
+.um-registration-toolbar-heading strong {
+  color: #f2f6ff !important;
+  font-size: 13px !important;
+  font-weight: 800 !important;
+}
+.um-registration-toolbar-heading span {
+  color: #9fb0ca !important;
+  font-size: 10px !important;
+  line-height: 1.4 !important;
+}
+.um-registration-toolbar-controls {
+  display: flex !important;
+  min-width: 0 !important;
+  flex-wrap: wrap !important;
+  gap: 9px !important;
+}
+.um-registration-search,
+.um-registration-filter {
+  display: flex !important;
+  min-width: 145px !important;
+  flex: 1 1 150px !important;
+  flex-direction: column !important;
+  gap: 5px !important;
+  color: #bdcbe0 !important;
+  font-size: 9px !important;
+  font-weight: 750 !important;
+}
+.um-registration-search input,
+.um-registration-filter select {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  min-height: 35px !important;
+  padding: 8px 10px !important;
+  border: 1px solid rgba(151, 174, 215, .28) !important;
+  border-radius: 8px !important;
+  outline: none !important;
+  background: #0c1727 !important;
+  color: #edf3ff !important;
+  font: inherit !important;
+  font-size: 10px !important;
+}
+.um-registration-search input:focus,
+.um-registration-filter select:focus {
+  border-color: #8ba7ff !important;
+  box-shadow: 0 0 0 3px rgba(139, 167, 255, .13) !important;
+}
+.um-registration-result-count {
+  align-self: center !important;
+  color: #8295b4 !important;
+  font-size: 9px !important;
+  white-space: nowrap !important;
+}
+
+html.usos-modernizer-registration-page input:not([type="checkbox"]):not([type="radio"]),
+html.usos-modernizer-registration-page select,
+html.usos-modernizer-registration-page textarea {
+  box-sizing: border-box !important;
+  max-width: 100% !important;
+  accent-color: #7295ff;
+  border: 1px solid rgba(151, 174, 215, .28) !important;
+  border-radius: 8px !important;
+  background: #0c1727 !important;
+  color: #edf3ff !important;
+  padding: 8px 10px !important;
+}
+
+html.usos-modernizer-registration-page button,
+html.usos-modernizer-registration-page input[type="submit"],
+html.usos-modernizer-registration-page input[type="button"] {
+  min-height: 32px !important;
+  padding: 7px 12px !important;
+  border: 1px solid rgba(139, 167, 255, .34) !important;
+  border-radius: 8px !important;
+  background: #1b2e49 !important;
+  color: #e8f0ff !important;
+  font-weight: 700 !important;
+  cursor: pointer !important;
+  transition: background .14s ease, border-color .14s ease, transform .14s ease !important;
+}
+
+html.usos-modernizer-registration-page button:hover,
+html.usos-modernizer-registration-page input[type="submit"]:hover,
+html.usos-modernizer-registration-page input[type="button"]:hover {
+  border-color: rgba(165, 190, 255, .78) !important;
+  background: #28466e !important;
+  transform: translateY(-1px) !important;
+}
+
+html.usos-modernizer-registration-page a {
+  color: #a9c2ff !important;
+  text-underline-offset: 3px;
+}
+
+html.usos-modernizer-registration-page a:hover {
+  color: #d3e0ff !important;
+}
+
+@media (max-width: 900px) {
+  .um-registration-toolbar {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .um-registration-result-count {
+    justify-self: end !important;
+  }
+}
+
+@media (max-width: 620px) {
+  html.usos-modernizer-registration-page table[data-usos-modernizer-registration-table="true"] {
+    display: block !important;
+    overflow-x: auto !important;
+    white-space: nowrap !important;
+  }
+  .um-registration-toolbar {
+    padding: 12px !important;
+  }
+}
+
+/* Explanatory USOS notices are collected below the actionable registration UI. */
+.um-registration-info-footer {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  margin: 28px 0 18px !important;
+  padding: 17px 18px 18px !important;
+  border: 1px solid rgba(139, 167, 255, .2) !important;
+  border-radius: 14px !important;
+  background: linear-gradient(145deg, #101d30 0%, #0c1727 100%) !important;
+  color: #e7eefb !important;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, .13) !important;
+}
+
+.um-registration-info-footer-heading {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 4px !important;
+  margin: 0 0 13px !important;
+  padding: 0 0 11px !important;
+  border-bottom: 1px solid rgba(145, 169, 210, .15) !important;
+}
+
+.um-registration-info-footer-heading h2 {
+  margin: 0 !important;
+  color: #eaf1ff !important;
+  font-size: 13px !important;
+  font-weight: 800 !important;
+}
+
+.um-registration-info-footer-heading p {
+  margin: 0 !important;
+  color: #91a5c3 !important;
+  font-size: 10px !important;
+  line-height: 1.45 !important;
+}
+
+.um-registration-info-footer-content {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  gap: 12px !important;
+  min-width: 0 !important;
+}
+
+.um-registration-info-item {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+}
+
+.um-registration-info-item > info-box,
+.um-registration-info-item > [role="alert"],
+.um-registration-info-item > [role="status"],
+.um-registration-info-item > .alert,
+.um-registration-info-item > .notice,
+.um-registration-info-item > .notification,
+.um-registration-info-item > .komunikat,
+.um-registration-info-item > .info-message,
+.um-registration-info-item > .uwb-alert,
+.um-registration-info-item > .uwb-info {
+  display: block !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+}
+
+@media (max-width: 700px) {
+  .um-registration-info-footer {
+    padding: 13px !important;
+  }
+}
+
+
+/* Duplicate explanatory notices are suppressed when USOS re-renders the same block. */
+html.usos-modernizer-registration-page [data-usos-modernizer-registration-info-duplicate="true"] {
+  display: none !important;
+}
