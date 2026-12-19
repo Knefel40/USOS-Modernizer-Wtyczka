@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>USOS Modernizer UŚ</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="popup">
+    <header class="header">
+      <div class="logo" aria-hidden="true">U</div>
+      <div>
+        <h1>USOS Modernizer</h1>
+        <p>Uniwersytet Śląski</p>
+      </div>
+      <span class="version">0.9.1</span>
+    </header>
+
+    <section class="status-card">
+      <span class="status-dot" id="statusDot"></span>
+      <div>
+        <strong id="statusTitle">Ładowanie ustawień…</strong>
+        <p id="statusDescription">Sprawdzam konfigurację rozszerzenia.</p>
+      </div>
+    </section>
+
+    <section class="settings" aria-label="Ustawienia rozszerzenia">
+      <label class="setting setting-main" for="enabled">
+        <span class="setting-copy">
+          <strong>Włącz rozszerzenie</strong>
+          <small>Aktywuje poprawki na USOSweb UŚ</small>
+        </span>
+        <input type="checkbox" id="enabled">
+        <span class="switch" aria-hidden="true"></span>
+      </label>
+
+      <div class="divider"></div>
+
+      <label class="setting" for="repairTimetable">
+        <span class="setting-copy">
+          <strong>Naprawa planu zajęć</strong>
+          <small>Poprawia fragmenty HTML wyświetlane jako tekst</small>
+        </span>
+        <input type="checkbox" id="repairTimetable">
+        <span class="switch" aria-hidden="true"></span>
+      </label>
+
+      <label class="setting" for="redesignTimetable">
+        <span class="setting-copy">
+          <strong>Odświeżenie planu zajęć</strong>
+          <small>Szerszy kalendarz, nowe karty i czytelniejsza typografia</small>
+        </span>
+        <input type="checkbox" id="redesignTimetable">
+        <span class="switch" aria-hidden="true"></span>
+      </label>
+
+      <div class="divider"></div>
+
+      <label class="setting" for="showTimeRange">
+        <span class="setting-copy">
+          <strong>Pełny przedział godzin</strong>
+          <small>Pokazuje godzinę rozpoczęcia i zakończenia zajęć</small>
+        </span>
+        <input type="checkbox" id="showTimeRange">
+        <span class="switch" aria-hidden="true"></span>
+      </label>
+
+      <label class="setting" for="redesignEntryDialog">
+        <span class="setting-copy">
+          <strong>Nowe okno szczegółów</strong>
+          <small>Odświeża wygląd okna po kliknięciu karty</small>
+        </span>
+        <input type="checkbox" id="redesignEntryDialog">
+        <span class="switch" aria-hidden="true"></span>
+      </label>
+
+      <label class="setting" for="showAcademicTitles">
+        <span class="setting-copy">
+          <strong>Tytuły naukowe prowadzących</strong>
+          <small>Odczytuje stopień z oficjalnej strony prowadzącego w USOS UŚ</small>
+        </span>
+        <input type="checkbox" id="showAcademicTitles">
+        <span class="switch" aria-hidden="true"></span>
+      </label>
+
+      <div class="divider"></div>
+
+      <label class="setting" for="redesignStaffProfiles">
+        <span class="setting-copy">
+          <strong>Nowy wygląd profili pracowników</strong>
+          <small>Porządkuje układ profilu, informacje, dane kontaktowe i listy przedmiotów</small>
+        </span>
+        <input type="checkbox" id="redesignStaffProfiles">
+        <span class="switch" aria-hidden="true"></span>
+      </label>
+
+      <div class="divider"></div>
+
+      <label class="setting" for="redesignDashboard">
+        <span class="setting-copy">
+          <strong>Nowy pulpit studenta</strong>
+          <small>Odświeża stronę „Na skróty”: ankiety, podpięcia, zajęcia, informacje i katalog</small>
+        </span>
+        <input type="checkbox" id="redesignDashboard">
+        <span class="switch" aria-hidden="true"></span>
+      </label>
+
+      <div class="divider"></div>
+
+      <label class="setting" for="redesignGrades">
+        <span class="setting-copy">
+          <strong>Nowy wygląd ocen końcowych</strong>
+          <small>Porządkuje semestry, wyszukiwarkę, statusy ocen i odnośniki do szczegółów</small>
+        </span>
+        <input type="checkbox" id="redesignGrades">
+        <span class="switch" aria-hidden="true"></span>
+      </label>
+
+      <div class="divider"></div>
+
+      <label class="setting" for="redesignRegistrations">
+        <span class="setting-copy">
+          <strong>Nowy wygląd rejestracji</strong>
+          <small>Porządkuje tabele rejestracji, wyszukiwanie przedmiotów i statusy zapisów</small>
+        </span>
+        <input type="checkbox" id="redesignRegistrations">
+        <span class="switch" aria-hidden="true"></span>
+      </label>
+
+      <div class="divider"></div>
+
+      <label class="setting" for="redesignUsosMail">
+        <span class="setting-copy">
+          <strong>Nowy wygląd USOSmail</strong>
+          <small>Porządkuje formularz wiadomości, odbiorców, załączniki oraz historię wysyłania</small>
+        </span>
+        <input type="checkbox" id="redesignUsosMail">
+        <span class="switch" aria-hidden="true"></span>
+      </label>
+    </section>
+
+    <footer>
+      <span>Rozszerzenie dla USOSweb Uniwersytetu Śląskiego</span>
+      <span id="saveStatus" aria-live="polite">Ustawienia zapisują się automatycznie</span>
+    </footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
