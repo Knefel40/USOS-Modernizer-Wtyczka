@@ -1,0 +1,43 @@
+<!doctype html>
+<html class="usos-modernizer-shell-enabled usos-modernizer-home-page" lang="pl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="styles/shell.css"><link rel="stylesheet" href="styles/dashboard.css">
+<style>
+body{margin:0;background:#0a111d;color:#e8eef9;font:14px Inter,Arial,sans-serif}
+.banner{height:92px;background:linear-gradient(90deg,#3b365b,#6b6887);display:flex;align-items:center;padding:0 40px;color:#fff;font-size:26px}
+.top-meta{height:24px;padding:3px 14px;background:#fff;color:#182033;font-size:11px}
+menu-top,menu-left,main-panel{display:block}
+main-panel{padding:24px;background:#0a111d}
+.local-home-table{width:100%;max-width:1300px;margin:auto}
+.um-dashboard-shell{margin:10px auto}
+.demo-survey{display:flex;align-items:center;gap:20px;padding:14px;background:#fff;color:#a8c0ff;border-radius:10px}
+.demo-survey img{width:70px;height:80px}
+.demo-survey a{padding:9px 14px;background:#fff;color:#b6c8ee}
+</style>
+</head>
+<body>
+<usos-layout>
+  <app-header slot="header">
+    <div slot="topbar" class="top-meta"><strong>Uniwersytet Śląski w Katowicach - Centralny System Uwierzytelniania</strong><span style="float:right">Zalogowany użytkownik: Jan Kowalski | zmień hasło | wyloguj się</span></div>
+    <div slot="banner" class="banner">Uniwersytet Śląski w Katowicach</div>
+  </app-header>
+  <menu-top slot="top-nav"><ul slot="nav"><li><a href="#">Aktualności</a></li><li><a href="#">Katalog</a></li><li><a href="#" class="active">Mój USOSweb</a></li><li><a href="#">Dla studentów</a></li></ul></menu-top>
+  <menu-left slot="side-nav"><div slot="side"><h4>NA SKRÓTY</h4><a href="#">Plan zajęć</a><a href="#">Grupy zajęciowe</a><h4>REJESTRACJE</h4><a href="#">Kalendarz</a><a href="#">Koszyk</a></div></menu-left>
+  <main-panel slot="page-body"><div class="usos-ui local-home-table">
+    <section class="um-dashboard-shell">
+      <header class="um-home-hero"><div class="um-home-hero-copy"><span class="um-home-eyebrow">UNIWERSYTET ŚLĄSKI · STREFA STUDENTA</span><h1>Pulpit studenta</h1><p>Najważniejsze sprawy, zajęcia i skróty zebrane w jednym miejscu.</p></div></header>
+      <article data-usos-modernizer-home-card="surveys"><h2 data-usos-modernizer-home-heading>Ankiety</h2><div class="demo-survey"><img alt="" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='70' height='80'%3E%3Crect width='70' height='80' fill='%23fff'/%3E%3Ccircle cx='35' cy='24' r='14' fill='%23504c68'/%3E%3Cpath d='M8 80Q10 45 35 45Q60 45 62 80' fill='%23504c68'/%3E%3C/svg%3E"><div><strong>Geografia polityczna (ćwiczenia)</strong><p>dr hab. Jarosław Tomasiewicz</p></div><a href="#">Wypełnij ankietę</a><strong>93%</strong></div></article>
+      <p>Treść pulpitu testowego.</p>
+    </section>
+  </div></main-panel>
+</usos-layout>
+<script>
+class UsosLayout extends HTMLElement { constructor(){ super(); const r=this.attachShadow({mode:'open'}); r.innerHTML='<div id="top-bar"><slot name="header"></slot></div><slot name="top-nav"></slot><div style="display:flex"><slot name="side-nav"></slot><slot name="page-body"></slot></div>'; }}
+class AppHeader extends HTMLElement { constructor(){ super(); const r=this.attachShadow({mode:'open'}); r.innerHTML='<div class="top-bar"><slot name="topbar"></slot></div><slot name="banner"></slot>'; }}
+class MenuTop extends HTMLElement { constructor(){ super(); const r=this.attachShadow({mode:'open'}); r.innerHTML='<nav><slot name="nav"></slot></nav>'; }}
+class MenuLeft extends HTMLElement { constructor(){ super(); const r=this.attachShadow({mode:'open'}); r.innerHTML='<nav><slot name="side"></slot></nav>'; }}
+class MainPanel extends HTMLElement { constructor(){ super(); const r=this.attachShadow({mode:'open'}); r.innerHTML='<div class="main-panel-inner"><slot name="page-body"></slot></div>'; }}
+customElements.define('usos-layout',UsosLayout);customElements.define('app-header',AppHeader);customElements.define('menu-top',MenuTop);customElements.define('menu-left',MenuLeft);customElements.define('main-panel',MainPanel);
+</script>
+</body></html>
