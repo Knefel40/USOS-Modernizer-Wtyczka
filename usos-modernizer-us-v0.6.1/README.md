@@ -38,9 +38,6 @@ Przy aktualizacji użyj nowego folderu i wyłącz lub usuń poprzednią kopię, 
 
 Rozszerzenie korzysta z uprawnienia `storage` do zapamiętywania przełączników. Moduł pulpitu działa lokalnie w przeglądarce. Nie wysyła danych do zewnętrznych usług i nie modyfikuje danych na serwerze uczelni.
 
-## Testowanie
-
-Kod sprawdzono pod kątem składni JavaScript, poprawności manifestu i integralności archiwum ZIP. Nie można go przetestować w cudzej zalogowanej sesji USOS. Po instalacji warto sprawdzić: czy wszystkie karty zostały przeniesione, czy ankieta nadal działa, czy podglądy tygodnia pokazują wszystkie dni i zajęcia oraz czy kliknięcie pozycji planu otwiera oryginalne szczegóły. Warto też wyłączyć i ponownie włączyć przełącznik pulpitu, aby zweryfikować przywracanie oryginalnego układu.
 
 ---
 
