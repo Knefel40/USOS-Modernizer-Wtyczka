@@ -47,9 +47,6 @@ Przy aktualizacji użyj nowego folderu i wyłącz lub usuń poprzednią kopię, 
 
 Rozszerzenie korzysta z uprawnienia `storage` do zapamiętywania przełączników. Moduł ocen działa lokalnie w przeglądarce. Nie wysyła danych do zewnętrznych usług i nie modyfikuje danych na serwerze uczelni.
 
-## Testowanie
-
-Przeprowadzono kontrolę składni JavaScript, manifestu, parsowania CSS i integralności archiwum ZIP. Moduł jest przygotowany na podstawie zrzutów ekranu strony ocen końcowych UŚ; nie był jeszcze testowany na żywej, zalogowanej sesji USOS. Po instalacji warto sprawdzić wyszukiwanie, filtrowanie, liczniki, linki „szczegóły” oraz zachowanie grup semestrów.
 
 ---
 
