@@ -54,15 +54,6 @@ Przy aktualizacji możesz podmienić zawartość poprzedniego folderu i klikną�
 
 Rozszerzenie korzysta z uprawnienia `storage` do zapamiętywania przełączników. Odczyt tytułu wykonuje zwykłe żądanie GET do oficjalnej strony profilu na tej samej domenie USOSweb UŚ, z użyciem aktualnej sesji przeglądarki. Nie ma backendu, nie wysyła danych studenta do zewnętrznych serwerów i nie modyfikuje danych na serwerze uczelni.
 
-## Testowanie
-
-Kod sprawdzono pod kątem składni JavaScript i poprawności pliku manifestu oraz archiwum ZIP. Nie można go przetestować w cudzej zalogowanej sesji USOS, dlatego po instalacji sprawdź:
-
-- czy w oknie szczegółów przy nazwisku pojawia się np. `dr hab. prof. UŚ`,
-- czy nazwisko nadal pozostaje klikalnym odnośnikiem,
-- czy w konsoli nie pojawia się błąd pobierania profilu,
-- czy kalendarz i nawigacja działają tak jak w wersji 0.3.0.
-
 
 ## Hotfix 0.4.2
 
