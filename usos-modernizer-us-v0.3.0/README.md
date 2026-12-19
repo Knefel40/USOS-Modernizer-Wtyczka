@@ -29,12 +29,3 @@ Przy aktualizacji możesz też podmienić zawartość poprzedniego folderu i kli
 ## Prywatność i uprawnienia
 
 Rozszerzenie korzysta z uprawnienia `storage` do zapamiętywania przełączników. Nie ma backendu, nie wysyła danych studenta i nie zmienia danych na serwerze uczelni. Wersja 0.3.0 nie wykonuje dodatkowych zapytań sieciowych do profili prowadzących. Wszystkie poprawki są nakładane lokalnie w przeglądarce.
-
-## Testowanie
-
-Kod sprawdzono pod kątem składni JavaScript i poprawności pliku manifestu. Rozszerzenia nie można uruchomić w cudzej zalogowanej sesji USOS, dlatego po instalacji należy zweryfikować:
-
-- czy karty pokazują np. `11:30–13:00`,
-- czy okno szczegółów ma nowy wygląd,
-- czy obok prowadzącego pojawia się tytuł, jeżeli jest dostępny w danych USOS,
-- czy kliknięcie kart, nawigacja między tygodniami i pozostałe funkcje USOS działają jak wcześniej.
