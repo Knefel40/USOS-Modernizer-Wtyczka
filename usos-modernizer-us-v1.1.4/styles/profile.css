@@ -1,0 +1,547 @@
+/* Scoped to staff profile pages only: _action=katalog2/osoby/pokazOsobe */
+html.usos-modernizer-profile-page,
+html.usos-modernizer-profile-page body {
+  background: #080f1c !important;
+  color: #e7eefb !important;
+}
+
+html.usos-modernizer-profile-page #layout-c22,
+html.usos-modernizer-profile-page .uwb-panels-layout {
+  box-sizing: border-box !important;
+  width: min(96vw, 1540px) !important;
+  max-width: 1540px !important;
+  margin: 20px auto 36px !important;
+  padding: 0 clamp(12px, 1.2vw, 20px) !important;
+  color: #e7eefb !important;
+}
+
+html.usos-modernizer-profile-page .uwb-imcover {
+  position: relative !important;
+  box-sizing: border-box !important;
+  display: flex !important;
+  align-items: flex-end !important;
+  min-height: clamp(180px, 18vw, 250px) !important;
+  margin: 0 0 20px !important;
+  padding: 24px clamp(18px, 2vw, 32px) !important;
+  overflow: hidden !important;
+  border: 1px solid rgba(148, 163, 184, .22) !important;
+  border-radius: 20px !important;
+  background-color: #18263c !important;
+  background-position: center 45% !important;
+  background-size: cover !important;
+  box-shadow: 0 16px 38px rgba(0, 0, 0, .24) !important;
+  isolation: isolate !important;
+}
+
+html.usos-modernizer-profile-page .uwb-imcover::before {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: -1 !important;
+  background: linear-gradient(90deg, rgba(6, 12, 24, .82), rgba(6, 12, 24, .22) 70%),
+              linear-gradient(0deg, rgba(6, 12, 24, .78), transparent 70%) !important;
+}
+
+html.usos-modernizer-profile-page #uwb-panels-layout-manager {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.55fr) minmax(290px, .85fr) !important;
+  align-items: start !important;
+  gap: clamp(14px, 1.5vw, 22px) !important;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+html.usos-modernizer-profile-page #uwb-main-column,
+html.usos-modernizer-profile-page #uwb-side-column {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 16px !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  float: none !important;
+}
+
+html.usos-modernizer-profile-page #uwb-main-column {
+  grid-column: 1 !important;
+  grid-row: 1 !important;
+}
+
+html.usos-modernizer-profile-page #uwb-side-column {
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+}
+
+html.usos-modernizer-profile-page #uwb-main-column:empty,
+html.usos-modernizer-profile-page #uwb-side-column:empty {
+  display: none !important;
+}
+
+html.usos-modernizer-profile-page .uwb-main-panels-container,
+html.usos-modernizer-profile-page .uwb-side-panels-container {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 16px !important;
+  width: 100% !important;
+  min-width: 0 !important;
+}
+
+html.usos-modernizer-profile-page .uwb-panel,
+html.usos-modernizer-profile-page .uwb-side-panel {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: clamp(15px, 1.4vw, 22px) !important;
+  border: 1px solid rgba(148, 163, 184, .18) !important;
+  border-radius: 16px !important;
+  background: linear-gradient(155deg, #121e30 0%, #0e1726 100%) !important;
+  color: #e7eefb !important;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, .18) !important;
+}
+
+html.usos-modernizer-profile-page .uwb-panel h1,
+html.usos-modernizer-profile-page .uwb-panel h2,
+html.usos-modernizer-profile-page .uwb-panel h3,
+html.usos-modernizer-profile-page .uwb-side-panel h1,
+html.usos-modernizer-profile-page .uwb-side-panel h2,
+html.usos-modernizer-profile-page .uwb-side-panel h3,
+html.usos-modernizer-profile-page .uwb-panel-title,
+html.usos-modernizer-profile-page .uwb-side-panel-title {
+  color: #f2f6ff !important;
+  font-weight: 750 !important;
+  letter-spacing: -.015em !important;
+  line-height: 1.35 !important;
+}
+
+html.usos-modernizer-profile-page .uwb-side-defs {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 0 !important;
+  width: 100% !important;
+}
+
+html.usos-modernizer-profile-page .uwb-side-defs .uwb-clearfix {
+  display: grid !important;
+  grid-template-columns: minmax(105px, .8fr) minmax(0, 1.2fr) !important;
+  align-items: start !important;
+  gap: 8px 14px !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 11px 0 !important;
+  border-bottom: 1px solid rgba(148, 163, 184, .13) !important;
+  color: #e7eefb !important;
+}
+
+html.usos-modernizer-profile-page .uwb-side-defs .uwb-clearfix:last-child {
+  border-bottom: 0 !important;
+}
+
+html.usos-modernizer-profile-page .uwb-side-defs .uwb-clearfix > div:first-child {
+  color: #9eacc2 !important;
+  font-size: 11px !important;
+  font-weight: 650 !important;
+  line-height: 1.5 !important;
+}
+
+html.usos-modernizer-profile-page .uwb-side-defs .uwb-clearfix > div:nth-child(2) {
+  min-width: 0 !important;
+  color: #edf3ff !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  line-height: 1.55 !important;
+  overflow-wrap: anywhere !important;
+}
+
+html.usos-modernizer-profile-page .uwb-panel a,
+html.usos-modernizer-profile-page .uwb-side-panel a {
+  color: #a9c1ff !important;
+  text-decoration: none !important;
+  overflow-wrap: anywhere !important;
+  transition: color 140ms ease, background-color 140ms ease !important;
+}
+
+html.usos-modernizer-profile-page .uwb-panel a:hover,
+html.usos-modernizer-profile-page .uwb-side-panel a:hover {
+  color: #d3e0ff !important;
+  text-decoration: underline !important;
+}
+
+html.usos-modernizer-profile-page .uwb-panel hr,
+html.usos-modernizer-profile-page .uwb-side-panel hr {
+  border: 0 !important;
+  border-top: 1px solid rgba(148, 163, 184, .18) !important;
+  margin: 14px 0 !important;
+}
+
+html.usos-modernizer-profile-page .uwb-panel img,
+html.usos-modernizer-profile-page .uwb-side-panel img {
+  max-width: 100% !important;
+  height: auto !important;
+  border-radius: 10px !important;
+}
+
+html.usos-modernizer-profile-page #uwb-side-column .uwb-panel,
+html.usos-modernizer-profile-page #uwb-side-column .uwb-side-panel {
+  overflow: hidden !important;
+}
+
+html.usos-modernizer-profile-page #uwb-main-column .uwb-panel,
+html.usos-modernizer-profile-page #uwb-main-column .uwb-side-panel {
+  line-height: 1.6 !important;
+}
+
+@media (max-width: 980px) {
+  html.usos-modernizer-profile-page #uwb-panels-layout-manager {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  html.usos-modernizer-profile-page #uwb-main-column,
+  html.usos-modernizer-profile-page #uwb-side-column {
+    grid-column: 1 !important;
+    grid-row: auto !important;
+  }
+}
+
+@media (max-width: 620px) {
+  html.usos-modernizer-profile-page #layout-c22,
+  html.usos-modernizer-profile-page .uwb-panels-layout {
+    width: 100% !important;
+    margin: 10px auto 24px !important;
+    padding: 0 10px !important;
+  }
+
+  html.usos-modernizer-profile-page .uwb-imcover {
+    min-height: 150px !important;
+    margin-bottom: 14px !important;
+    padding: 16px !important;
+    border-radius: 14px !important;
+  }
+
+  html.usos-modernizer-profile-page .uwb-panel,
+  html.usos-modernizer-profile-page .uwb-side-panel {
+    padding: 13px !important;
+    border-radius: 13px !important;
+  }
+
+  html.usos-modernizer-profile-page .uwb-side-defs .uwb-clearfix {
+    grid-template-columns: minmax(90px, .75fr) minmax(0, 1.25fr) !important;
+    gap: 6px 9px !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.usos-modernizer-profile-page * {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* 0.5.1 — use the available content width instead of inheriting the old
+   fixed-width wrapper. The corresponding .main-panel-inner rule is also
+   injected into main-panel's open Shadow DOM by staff-profile.js. */
+html.usos-modernizer-profile-page main#layout-main-content,
+html.usos-modernizer-profile-page .layout-fixed-wrapper {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+}
+
+html.usos-modernizer-profile-page .layout-fixed-wrapper {
+  margin-inline: auto !important;
+}
+
+html.usos-modernizer-profile-page #layout-c22,
+html.usos-modernizer-profile-page .uwb-panels-layout {
+  width: min(100%, 1680px) !important;
+  max-width: 1680px !important;
+  margin: 18px auto 34px !important;
+  padding-inline: clamp(14px, 2vw, 30px) !important;
+  background: transparent !important;
+}
+
+html.usos-modernizer-profile-page #uwb-panels-layout-manager {
+  grid-template-columns: minmax(0, 1.7fr) minmax(320px, .9fr) !important;
+  align-items: start !important;
+  gap: clamp(18px, 2vw, 30px) !important;
+  background: transparent !important;
+}
+
+/* Clear legacy column fills and float/width constraints that leave an empty
+   grey strip between the main profile content and the sidebar. */
+html.usos-modernizer-profile-page #uwb-main-column,
+html.usos-modernizer-profile-page #uwb-side-column,
+html.usos-modernizer-profile-page #uwb-main-column > *,
+html.usos-modernizer-profile-page #uwb-side-column > *,
+html.usos-modernizer-profile-page .uwb-main-panels-container,
+html.usos-modernizer-profile-page .uwb-side-panels-container {
+  box-sizing: border-box !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  background: transparent !important;
+}
+
+html.usos-modernizer-profile-page #uwb-main-column > *,
+html.usos-modernizer-profile-page #uwb-side-column > *,
+html.usos-modernizer-profile-page .uwb-main-panels-container > *,
+html.usos-modernizer-profile-page .uwb-side-panels-container > * {
+  width: 100% !important;
+  float: none !important;
+  margin-inline: 0 !important;
+}
+
+html.usos-modernizer-profile-page #uwb-main-column .uwb-panel,
+html.usos-modernizer-profile-page #uwb-main-column .uwb-side-panel,
+html.usos-modernizer-profile-page #uwb-side-column .uwb-panel,
+html.usos-modernizer-profile-page #uwb-side-column .uwb-side-panel {
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+}
+
+/* Coordinated subjects/history: improve long lists without changing their
+   text, links, or original ordering. */
+html.usos-modernizer-profile-page #uwb-main-column .uwb-panel,
+html.usos-modernizer-profile-page #uwb-main-column .uwb-side-panel {
+  line-height: 1.7 !important;
+  overflow-wrap: anywhere !important;
+}
+
+html.usos-modernizer-profile-page #uwb-main-column ul,
+html.usos-modernizer-profile-page #uwb-main-column ol {
+  margin: 10px 0 !important;
+  padding-left: 22px !important;
+}
+
+html.usos-modernizer-profile-page #uwb-main-column li {
+  padding: 5px 0 !important;
+  border-bottom: 1px solid rgba(148, 163, 184, .10) !important;
+}
+
+html.usos-modernizer-profile-page #uwb-main-column li:last-child {
+  border-bottom: 0 !important;
+}
+
+@media (max-width: 1120px) {
+  html.usos-modernizer-profile-page #uwb-panels-layout-manager {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}
+
+@media (max-width: 620px) {
+  html.usos-modernizer-profile-page #layout-c22,
+  html.usos-modernizer-profile-page .uwb-panels-layout {
+    width: 100% !important;
+    padding-inline: 10px !important;
+  }
+}
+
+/* Compact, readable weekly agenda replacing the tiny native timetable on staff profiles. */
+html.usos-modernizer-profile-page .um-profile-week-agenda {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 9px !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  margin: 10px 0 0 !important;
+  padding: 0 !important;
+  color: #e7eefb !important;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+}
+
+html.usos-modernizer-profile-page .um-profile-week-agenda-toolbar {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 10px !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 1px 2px !important;
+}
+
+html.usos-modernizer-profile-page .um-profile-week-agenda-label {
+  color: #9fb6e8 !important;
+  font-size: 10px !important;
+  font-weight: 850 !important;
+  letter-spacing: .075em !important;
+  line-height: 1.3 !important;
+  text-transform: uppercase !important;
+}
+
+html.usos-modernizer-profile-page .um-profile-week-agenda-full-link {
+  flex: 0 0 auto !important;
+  margin-left: auto !important;
+  padding: 3px 8px !important;
+  border: 1px solid rgba(139, 167, 255, .22) !important;
+  border-radius: 999px !important;
+  background: rgba(139, 167, 255, .09) !important;
+  color: #cbd9f4 !important;
+  font-size: 9px !important;
+  font-weight: 750 !important;
+  line-height: 1.25 !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+}
+
+html.usos-modernizer-profile-page .um-profile-week-agenda-full-link:hover {
+  border-color: rgba(139, 167, 255, .55) !important;
+  background: rgba(139, 167, 255, .17) !important;
+  color: #ffffff !important;
+}
+
+html.usos-modernizer-profile-page .um-profile-week-agenda-count {
+  flex: 0 0 auto !important;
+  padding: 3px 8px !important;
+  border: 1px solid rgba(139, 167, 255, .2) !important;
+  border-radius: 999px !important;
+  background: rgba(139, 167, 255, .08) !important;
+  color: #cbd9f4 !important;
+  font-size: 9px !important;
+  font-weight: 750 !important;
+  line-height: 1.25 !important;
+  white-space: nowrap !important;
+}
+
+html.usos-modernizer-profile-page .um-profile-week-agenda-days {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  gap: 7px !important;
+  width: 100% !important;
+  min-width: 0 !important;
+}
+
+html.usos-modernizer-profile-page .um-profile-week-agenda-day {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 6px !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 8px 9px !important;
+  border: 1px solid rgba(148, 169, 207, .14) !important;
+  border-radius: 10px !important;
+  background: linear-gradient(145deg, rgba(17, 30, 48, .92), rgba(11, 21, 35, .9)) !important;
+}
+
+html.usos-modernizer-profile-page .um-profile-week-agenda-day-title {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 0 6px !important;
+  border: 0 !important;
+  border-bottom: 1px solid rgba(148, 169, 207, .14) !important;
+  color: #dbe7fb !important;
+  font-size: 10px !important;
+  font-weight: 850 !important;
+  line-height: 1.3 !important;
+}
+
+html.usos-modernizer-profile-page .um-profile-week-agenda-events {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 5px !important;
+  width: 100% !important;
+  min-width: 0 !important;
+}
+
+html.usos-modernizer-profile-page .um-profile-week-agenda-event {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  gap: 4px !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 7px 8px !important;
+  border: 1px solid rgba(139, 167, 255, .18) !important;
+  border-left: 3px solid #8a9ff2 !important;
+  border-radius: 8px !important;
+  background: linear-gradient(145deg, rgba(33, 54, 86, .92), rgba(20, 35, 57, .92)) !important;
+  color: #eaf1ff !important;
+  text-align: left !important;
+  white-space: normal !important;
+  cursor: pointer !important;
+  transition: border-color 140ms ease, transform 140ms ease, background-color 140ms ease !important;
+}
+
+html.usos-modernizer-profile-page .um-profile-week-agenda-event:hover {
+  transform: translateY(-1px) !important;
+  border-color: rgba(139, 167, 255, .55) !important;
+  background: #21395c !important;
+}
+
+html.usos-modernizer-profile-page .um-profile-week-agenda-event:focus-visible {
+  outline: 2px solid #8ba7ff !important;
+  outline-offset: 2px !important;
+}
+
+html.usos-modernizer-profile-page .um-profile-week-agenda-event-head {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 6px !important;
+  width: 100% !important;
+  min-width: 0 !important;
+}
+
+html.usos-modernizer-profile-page .um-profile-week-agenda-event-time {
+  color: #afc5ff !important;
+  font-size: 9px !important;
+  font-weight: 850 !important;
+  line-height: 1.3 !important;
+  font-variant-numeric: tabular-nums !important;
+  white-space: nowrap !important;
+}
+
+html.usos-modernizer-profile-page .um-profile-week-agenda-event-kind {
+  display: inline-flex !important;
+  align-items: center !important;
+  max-width: 56% !important;
+  overflow: hidden !important;
+  padding: 2px 6px !important;
+  border: 1px solid rgba(139, 167, 255, .18) !important;
+  border-radius: 999px !important;
+  background: rgba(139, 167, 255, .08) !important;
+  color: #c3d3f4 !important;
+  font-size: 8px !important;
+  font-weight: 750 !important;
+  line-height: 1.3 !important;
+  text-overflow: ellipsis !important;
+  white-space: nowrap !important;
+}
+
+html.usos-modernizer-profile-page .um-profile-week-agenda-event-title {
+  display: -webkit-box !important;
+  overflow: hidden !important;
+  color: #f1f5ff !important;
+  font-size: 10px !important;
+  font-weight: 730 !important;
+  line-height: 1.4 !important;
+  overflow-wrap: anywhere !important;
+  -webkit-box-orient: vertical !important;
+  -webkit-line-clamp: 4 !important;
+}
+
+html.usos-modernizer-profile-page .um-profile-week-agenda-event-details,
+html.usos-modernizer-profile-page .um-profile-week-agenda-empty {
+  color: #aebdd4 !important;
+  font-size: 9px !important;
+  line-height: 1.35 !important;
+  overflow-wrap: anywhere !important;
+}
+
+@media (max-width: 620px) {
+  html.usos-modernizer-profile-page .um-profile-week-agenda-day {
+    padding: 7px !important;
+  }
+}
